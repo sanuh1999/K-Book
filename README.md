@@ -78,7 +78,7 @@ User Request
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/your-username/k-book.git
+git clone https://github.com/sanuh1999/K-Book.git
 cd k-book
 
 # 2. Configure Kafka
